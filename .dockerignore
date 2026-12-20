@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+data/
+*.db
+*.session*
+*.head*
+cloudflared.exe
+__pycache__/
+*.pyc
+.venv/
+venv/
+tests/
